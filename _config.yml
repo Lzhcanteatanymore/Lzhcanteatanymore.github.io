@@ -1,8 +1,8 @@
 
 # Site settings
-title: "Zihan Lou"
+title: "Zihan (Henry) Lou"
 email: "zihan-lou@uiowa.edu"
-description: "Ph.D. Student in Statistics at the University of Iowa."
+description: "Personal academic website of Zihan (Henry) Lou, Ph.D. Student in Statistics at the University of Iowa."
 url: "https://lzhcanteatanymore.github.io"
 baseurl: ""
 github_username: Lzhcanteatanymore
@@ -35,7 +35,7 @@ plugins:
 
 # Author profile
 author:
-  name: "Zihan Lou"
+  name: "Zihan (Henry) Lou"
   avatar: "/assets/images/profile.jpg"
   bio: "Ph.D. Student in Statistics"
   location: "Iowa City, IA, USA"
