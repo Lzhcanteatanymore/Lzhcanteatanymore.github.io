@@ -5,7 +5,7 @@ Ph.D. student in Statistics at the University of Iowa.
 
 ## Website
 
-https://lzhcanteatanymore.github.io/
+https://zihan-lou.github.io/
 
 ## Research Interests
 
