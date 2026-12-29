@@ -3,9 +3,9 @@
 title: "Zihan (Henry) Lou"
 email: "zihan-lou@uiowa.edu"
 description: "Personal academic website of Zihan (Henry) Lou, Ph.D. Student in Statistics at the University of Iowa."
-url: "https://lzhcanteatanymore.github.io"
+url: "https://zihan-lou.github.io"
 baseurl: ""
-github_username: Lzhcanteatanymore
+github_username: zihan-lou
 
 # Theme settings
 minimal_mistakes_skin: default
@@ -50,7 +50,7 @@ author:
       url: "https://stat.uiowa.edu/"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/Lzhcanteatanymore"
+      url: "https://github.com/zihan-lou"
     - label: "ORCID"
       icon: "fab fa-fw fa-orcid"
       url: "https://orcid.org/0009-0009-0372-8615"
@@ -63,7 +63,7 @@ footer:
       url: "mailto:zihan-lou@uiowa.edu"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/Lzhcanteatanymore"
+      url: "https://github.com/zihan-lou"
     - label: "ORCID"
       icon: "fab fa-fw fa-orcid"
       url: "https://orcid.org/0009-0009-0372-8615"
