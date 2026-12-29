@@ -5,6 +5,6 @@ permalink: /cv/
 author_profile: true
 ---
 
-[Download CV (PDF)](/CV.pdf?v=2)
+[Download CV (PDF)](/CV.pdf?v={{ site.time | date: '%s' }})
 
-<iframe src="/CV.pdf?v=2" width="100%" height="1100px" style="border: none;"></iframe>
+<iframe src="/CV.pdf?v={{ site.time | date: '%s' }}" width="100%" height="1100px" style="border: none;"></iframe>
